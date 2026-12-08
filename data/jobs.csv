@@ -1,0 +1,25 @@
+job_id,title,company,location,work_mode,employment_type,salary_min,salary_max,currency,posted_date,source_url,description,skills
+J001,Data Analyst,Northstar Retail,New York NY,Hybrid,Full-time,72000,98000,USD,2026-10-02,https://example.com/jobs/J001,Analyze customer and sales performance,SQL|Excel|Tableau|Python
+J002,Data Analyst,Blue Oak Health,Chicago IL,Remote,Full-time,68000,92000,USD,2026-10-05,https://example.com/jobs/J002,Build operational dashboards,SQL|Power BI|Excel|Statistics
+J003,Senior Data Analyst,Orbit Finance,New York NY,Hybrid,Full-time,105000,138000,USD,2026-10-08,https://example.com/jobs/J003,Own reporting and experimentation,SQL|Python|Tableau|A/B Testing
+J004,Data Scientist,Quarry Labs,San Francisco CA,Hybrid,Full-time,128000,172000,USD,2026-10-09,https://example.com/jobs/J004,Develop predictive models,Python|Machine Learning|SQL|Statistics
+J005,Data Scientist,Northstar Retail,Austin TX,Remote,Full-time,115000,158000,USD,2026-10-11,https://example.com/jobs/J005,Forecast demand and customer behavior,Python|Machine Learning|Scikit-learn|SQL
+J006,Senior Data Scientist,Orbit Finance,New York NY,Hybrid,Full-time,152000,198000,USD,2026-10-12,https://example.com/jobs/J006,Lead model development and deployment,Python|Machine Learning|AWS|MLOps
+J007,Data Engineer,Maple Cloud,Seattle WA,Remote,Full-time,118000,160000,USD,2026-10-13,https://example.com/jobs/J007,Build reliable data pipelines,Python|SQL|Spark|AWS
+J008,Data Engineer,Blue Oak Health,Boston MA,Hybrid,Full-time,102000,145000,USD,2026-10-14,https://example.com/jobs/J008,Transform healthcare data,SQL| dbt|Snowflake|Airflow
+J009,Senior Data Engineer,Quarry Labs,San Francisco CA,Hybrid,Full-time,145000,192000,USD,2026-10-16,https://example.com/jobs/J009,Own streaming platform infrastructure,Python|Kafka|Spark|AWS
+J010,Analytics Engineer,Northstar Retail,Remote US,Remote,Full-time,110000,148000,USD,2026-10-17,https://example.com/jobs/J010,Model analytics-ready warehouse tables,SQL|dbt|Snowflake|Git
+J011,BI Analyst,Blue Oak Health,Denver CO,Hybrid,Full-time,70000,96000,USD,2026-10-19,https://example.com/jobs/J011,Create self-service reporting,Power BI|SQL|Excel|Data Modeling
+J012,Machine Learning Engineer,Quarry Labs,San Francisco CA,Hybrid,Full-time,150000,205000,USD,2026-10-20,https://example.com/jobs/J012,Ship production ML systems,Python|Machine Learning|Docker|Kubernetes
+J013,Data Analyst,Maple Cloud,Seattle WA,Remote,Contract,65000,88000,USD,2026-10-21,https://example.com/jobs/J013,Measure product adoption,SQL|Looker|Python|Excel
+J014,Product Data Analyst,Orbit Finance,Remote US,Remote,Full-time,90000,125000,USD,2026-10-22,https://example.com/jobs/J014,Run product experiments,SQL|Python|A/B Testing|Statistics
+J015,Data Engineer,Northstar Retail,Chicago IL,Hybrid,Full-time,108000,149000,USD,2026-10-23,https://example.com/jobs/J015,Maintain batch data pipelines,Python|Airflow|SQL|AWS
+J016,Data Scientist,Blue Oak Health,Boston MA,Hybrid,Full-time,122000,165000,USD,2026-10-24,https://example.com/jobs/J016,Build risk models,Python|Machine Learning|Statistics|SQL
+J017,Analytics Engineer,Maple Cloud,Remote US,Remote,Full-time,116000,154000,USD,2026-10-25,https://example.com/jobs/J017,Build trusted metrics layer,dbt|SQL|Snowflake|Git
+J018,BI Analyst,Northstar Retail,Austin TX,On-site,Full-time,68000,90000,USD,2026-10-26,https://example.com/jobs/J018,Support merchandising decisions,Power BI|Excel|SQL|Data Modeling
+J019,Senior Data Analyst,Quarry Labs,Seattle WA,Remote,Full-time,110000,146000,USD,2026-10-27,https://example.com/jobs/J019,Analyze growth and retention,SQL|Python|Looker|A/B Testing
+J020,Data Engineer,Orbit Finance,New York NY,Hybrid,Full-time,125000,168000,USD,2026-10-28,https://example.com/jobs/J020,Develop governed warehouse pipelines,SQL|Spark|Snowflake|Airflow
+J021,Machine Learning Engineer,Maple Cloud,Seattle WA,Remote,Full-time,142000,190000,USD,2026-10-29,https://example.com/jobs/J021,Deploy models at scale,Python|MLOps|AWS|Docker
+J022,Data Analyst,Quarry Labs,Denver CO,Remote,Full-time,74000,99000,USD,2026-10-30,https://example.com/jobs/J022,Support research and reporting,SQL|Python|Excel|Tableau
+J023,Data Scientist,Orbit Finance,New York NY,Hybrid,Full-time,130000,176000,USD,2026-10-31,https://example.com/jobs/J023,Improve fraud detection,Python|Machine Learning|SQL|Scikit-learn
+J024,Senior Data Engineer,Blue Oak Health,Boston MA,Hybrid,Full-time,138000,184000,USD,2026-11-01,https://example.com/jobs/J024,Lead data platform reliability,Python|Airflow|AWS|Spark
